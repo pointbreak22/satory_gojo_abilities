@@ -1,0 +1,44 @@
+{
+  "Appearance": "TriOrb_Blue_Tier1",
+  "Radius": 0.3,
+  "Height": 0.6,
+  "MuzzleVelocity": 28,
+  "TerminalVelocity": 43,
+  "Gravity": 0.4,
+  "VerticalCenterShot": 0.6,
+  "HorizontalCenterShot": 0.4,
+  "DepthShot": 0.5,
+  "Bounciness": 0,
+  "SticksVertically": true,
+  "TimeToLive": 0,
+  "Damage": 0,
+  "HitParticles": { "SystemId": "Impact_Ice" },
+  "MissParticles": { "SystemId": "Impact_Ice" },
+  "DeathParticles": { "SystemId": "Impact_Ice" },
+  "DeathEffectsOnHit": true,
+  "DeadTime": 0,
+  "DeadTimeMiss": 0,
+  "ExplosionConfig": {
+    "DamageEntities": false,
+    "DamageBlocks": false,
+    "BlockDamageRadius": 8,
+    "EntityDamage": 0.0,
+    "EntityDamageRadius": 8,
+    "EntityDamageFalloff": 1.0,
+    "Knockback": {
+      "Type": "Point",
+      "VelocityConfig": {
+        "AirResistance": 0.97,
+        "AirResistanceMax": 0.96,
+        "GroundResistance": 0.94,
+        "GroundResistanceMax": 0.3,
+        "Threshold": 3.0
+      },
+      "Force": -40,
+      "VelocityType": "Set"
+    }
+  },
+
+  "$Comment_1": "TIER 0 (Blue/pull) - weakest charge level (released before 0.5s hold). Radius 4, pull Force -5. Held 0.5-1.0s.",
+  "$Comment_2": "Added 'SticksVertically': true (same fix confirmed needed for the Purple ability - without it, side/wall hits didn't register, only top-down ones) and the 'DeadTime'/'DeadTimeMiss': 0 + 'SticksVertically' combo confirmed from the real Bomb_Potion_Poison.json for reliable instant detonation from any angle."
+}

@@ -1,0 +1,40 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Weapon_Infinity_Marble.name"
+  },
+  "Categories": [
+    "Items.Weapons"
+  ],
+  "Quality": "Rare",
+  "ItemLevel": 40,
+  "Model": "Items/Weapons/TriOrb/TriOrb_Focus.blockymodel",
+  "Texture": "Items/Weapons/TriOrb/TriOrb_Focus_Texture.png",
+  "PlayerAnimationsId": "Spellbook",
+  "Interactions": {
+    "Primary": "TriOrb_Primary",
+    "Secondary": "TriOrb_Secondary",
+    "Ability1": "TriOrb_Ability1"
+  },
+  "IconProperties": {
+    "Scale": 0.6,
+    "Translation": [-8.0, -8.0],
+    "Rotation": [30, 45, 0]
+  },
+  "Scale": 0.8,
+  "DroppedItemAnimation": "Items/Animations/Dropped/Dropped_Diagonal_Left.blockyanim",
+  "Icon": "Icons/ItemsGenerated/Weapon_Infinity_Marble.png",
+  "Tags": {
+    "Type": ["Tool"],
+    "Family": ["TriOrb"]
+  },
+  "Weapon": {},
+  "ItemSoundSetId": "ISS_Weapons_Books",
+
+  "$Comment_1": "Root item definition for the TriOrb Focus. Mirrors the real Weapon_Spellbook_Fire.json (Common/.../Weapon_Spellbook_Fire.json) field-for-field where possible: Categories, Model/Texture, PlayerAnimationsId, Interactions.Primary/Secondary and the InteractionVars override pattern are all confirmed real fields taken from that file.",
+  "$Comment_2": "Categories is 'Items.Weapons' because that is what the confirmed example uses to get Primary/Secondary interactions working at all - I could not confirm whether 'Items.Tools' also grants Interactions, so I left Tags.Type as 'Tool' as a softer visual/sorting hint and kept Categories as the tested-safe value. If you want it to *not* live in the weapons inventory tab, try switching Categories to 'Items.Tools' and see if the abilities still fire.",
+  "$Comment_3": "PlayerAnimationsId 'Spellbook' reuses the game's existing raise-hand/cast animation set (Cast_Hurl, Cast_Hurl_Charged, Cast_Push, ...) so the character visibly raises a hand/book-like gesture without needing a new custom animation.",
+  "$Comment_4": "Model/Texture point at Common/Items/Weapons/TriOrb/TriOrb_Focus.blockymodel + _Texture.png, included in this mod as a small floating prism/crystal - NOT a sword/staff/book silhouette, per your request that it not look like a weapon.",
+  "$Comment_5": "RENAMED from Item_TriOrb_Focus.json to Weapon_Infinity_Marble.json: confirmed real items (Weapon_Sword_Iron.json, Weapon_Spellbook_Fire.json, ...) are referenced in the real 'give' command by their FILENAME with no 'Item_' prefix (see Server/MacroCommands/Kit_Iron.json: 'give Weapon_Sword_Iron'). So once/if this mod loads, the expected in-game command to obtain it is: give Weapon_Infinity_Marble",
+  "$Comment_6": "FIXED: removed 'InteractionVars' - in-game log gave 'Failed to decode asset: **Weapon_Infinity_Marble_InteractionVars_TriOrb_Cast_Blue_Cost_Interactions_0'. Root cause: I copied the real example's '{Parent, Costs}' override object wrong - in the real file it targets the StatsCondition-type orchestrator (Spellbook_Cast_Hurl_Charged, which HAS a 'Costs' field), but I pointed it at TriOrb_Cast_Blue_Cost, which is a ChangeStat-type interaction using 'StatModifiers', not 'Costs' - the override didn't match that file's schema and failed to validate. Since TriOrb_Cast_Blue/Red/Purple_Charged.json already hardcode their own Mana cost via their own top-level 'Costs' field, this whole InteractionVars block was unnecessary (it only exists in the real game to let several item VARIANTS share one interaction chain while overriding just the cost) - removing it is the correct fix, not a workaround.",
+  "$Comment_7": "ADDED 'Ability1': confirmed real field - Server/Item/Items/Weapon/Staff/Weapon_Staff_Crystal_Flame.json has 'Interactions': {'Primary':..., 'Secondary':..., 'Ability1': 'Root_Weapon_Stick_Fire_Ability1_Entry'}. This is the THIRD input slot (your 'Я' key) - wired here to the Purple laser combo."
+}

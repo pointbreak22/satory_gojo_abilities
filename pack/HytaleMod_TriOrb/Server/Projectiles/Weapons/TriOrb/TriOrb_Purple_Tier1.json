@@ -1,0 +1,61 @@
+{
+  "Appearance": "TriOrb_Purple_Laser",
+  "Radius": 0.1,
+  "Height": 0.2,
+  "MuzzleVelocity": 30,
+  "TerminalVelocity": 30,
+  "Gravity": 3,
+  "Bounciness": 0,
+  "SticksVertically": true,
+  "TimeToLive": 0,
+  "Damage": 25,
+  "HitParticles": { "SystemId": "VoidImpact", "Scale": 1.0 },
+  "MissParticles": { "SystemId": "VoidImpact", "Scale": 1.0 },
+  "DeathParticles": { "SystemId": "VoidImpact", "Scale": 1.0 },
+  "DeathEffectsOnHit": true,
+  "DeadTime": 0,
+  "DeadTimeMiss": 0,
+  "ExplosionConfig": {
+    "DamageEntities": false,
+    "DamageBlocks": false,
+    "BlockDamageRadius": 4,
+    "BlockDropChance": 0.0,
+    "EntityDamage": 25.0,
+    "EntityDamageRadius": 4,
+    "EntityDamageFalloff": 1.0,
+    "Knockback": {
+      "Type": "Point",
+      "VelocityConfig": {
+        "AirResistance": 0.97,
+        "AirResistanceMax": 0.96,
+        "GroundResistance": 0.94,
+        "GroundResistanceMax": 0.3,
+        "Threshold": 3.0
+      },
+      "Force": 4,
+      "VelocityType": "Set"
+    },
+    "ItemTool": {
+      "Specs": [
+        { "Power": 999, "GatherType": "SoftBlocks" },
+        { "Power": 999, "GatherType": "Soils" },
+        { "Power": 999, "GatherType": "Woods" },
+        { "Power": 999, "GatherType": "Rocks" },
+        { "Power": 999, "GatherType": "Benches" },
+        { "Power": 999, "GatherType": "VolcanicRocks" },
+        { "Power": 999, "GatherType": "OreCopper" },
+        { "Power": 999, "GatherType": "OreIron" },
+        { "Power": 999, "GatherType": "OreSilver" },
+        { "Power": 999, "GatherType": "OreGold" },
+        { "Power": 999, "GatherType": "OreThorium" },
+        { "Power": 999, "GatherType": "OreCobalt" },
+        { "Power": 999, "GatherType": "OreAdamantite" },
+        { "Power": 999, "GatherType": "OreMithril" }
+      ]
+    }
+  },
+
+  "$Comment_1": "TIER 1 - held 0.5-1.0s. Radius 4, Damage 25.",
+  "$Comment_2": "Expanded ItemTool.Specs to cover EVERY GatherType seen anywhere in the base game's own Explode_Generic.json plus all ore types we found (Copper/Iron/Silver/Gold/Thorium/Cobalt/Adamantite/Mithril) plus VolcanicRocks - so wood, dirt, stone, ore veins, everything in BlockDamageRadius should break, not just the handful of categories we originally picked.",
+  "$Comment_3": "'Scale' on the Hit/Miss/DeathParticles is an UNVERIFIED guess for making the visual explosion size reflect this tier's power - confirmed real usage of a particle 'Scale' field exists (Weapon_Staff_Crystal_Flame.json's Fireball_Impact configs use Scale on WorldParticles entries), but I haven't confirmed it works identically on this Projectile schema's flat HitParticles/MissParticles/DeathParticles field - worth checking in-game."
+}

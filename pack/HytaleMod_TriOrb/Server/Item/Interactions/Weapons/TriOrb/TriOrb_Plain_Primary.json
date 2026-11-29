@@ -1,0 +1,9 @@
+{
+  "Type": "Simple",
+  "Next": {
+    "Type": "UseBlock",
+    "Failed": "Unarmed_Attack"
+  },
+
+  "$Comment": "Empty hand LMB like the game's own (use block, else punch); bound by the plugin while Gojo abilities are turned off with /satoru."
+}

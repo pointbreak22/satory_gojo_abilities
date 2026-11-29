@@ -1,0 +1,14 @@
+{
+  "Group": "com.pointbreak22.triorb",
+  "Name": "TriOrb",
+  "Version": "1.0.0",
+  "Description": "Infinity Marble focus item with three Gojo-inspired orb abilities (pull / push / erase laser).",
+  "IncludesAssetPack": true,
+  "ServerVersion": ">=0.7.7 || >=0.8.0-pre.7",
+
+  "$Comment_1": "CONFIRMED real field names - decompiled from com/hypixel/hytale/common/plugin/PluginManifest.class inside HytaleServer.jar (BuilderCodec field keys: Group, Name, Version, Description, Authors, Website, Main, ServerVersion, Dependencies, OptionalDependencies, LoadBefore, DisabledByDefault, IncludesAssetPack, SubPlugins). The literal string 'manifest.json' is also hardcoded in PluginManager.class, confirming this exact filename.",
+  "$Comment_2": "'Main' (a fully-qualified Java class name extending JavaPlugin/PluginBase) is OMITTED here since this mod has no compiled code - only data/assets. 'IncludesAssetPack': true is my best-effort reading of that flag's purpose (the base game's OWN Assets.zip carries an identical minimal manifest.json {Group:'Hytale', Name:'Hytale'} with no Main field, and is loaded as an asset pack - so a pure-content plugin without 'Main' looks intentionally supported). Not 100% certain this flag alone is sufficient; if the server logs an error about a missing 'Main' class, that will confirm code is mandatory even for asset-only plugins.",
+  "$Comment_3": "'Version' must satisfy the engine's Semver parsing (ManifestUtil.getVersion default is '0.0.0-dev', and there's a LEGACY_DATED_VERSION regex '^\\\\d{4}\\\\.\\\\d{2}\\\\.\\\\d{2}-.+' also accepted) - plain '1.0.0' should parse as a normal semver.",
+  "$Comment_4": "Common/ and Server/ folders sit as SIBLINGS of this manifest.json (not nested under an extra 'Assets/' folder) - this mirrors exactly how Assets.zip itself is laid out (manifest.json at the zip root, Common/ and Server/ next to it).",
+  "$Comment_5": "VERIFIED IN-GAME (client log, 2026-09-04): without ServerVersion the server logs 'Plugin com.pointbreak22.triorb:TriOrb does not specify a target server version... This will be a hard error in the future'. The running server reported 'Booting up HytaleServer - Version: 0.6.3'. '>=0.6.0' is my best-effort guess at the SemverRange syntax (not confirmed against docs) - if the server rejects this string specifically, try a plain '0.6.3' or '^0.6.0' instead."
+}

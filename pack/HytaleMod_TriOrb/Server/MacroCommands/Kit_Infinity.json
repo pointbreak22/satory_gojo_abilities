@@ -1,0 +1,9 @@
+{
+  "Name": "kit infinity",
+  "Description": "server.commands.kitInfinity.desc",
+  "Commands": [
+    "give Weapon_Infinity_Marble"
+  ],
+
+  "$Comment": "Modeled directly on the confirmed real Server/MacroCommands/Kit_Iron.json and Kit_Debug.json (same 'Name'/'Description'/'Commands' shape, same bare 'give <ItemFileName>' command syntax). If the game's macro-command system picks this file up the same way it picks up the base game's Kit_* files, typing '/kit infinity' (or however the base kits are invoked - check Kit_Iron's own invocation method in-game first) should give you one Weapon_Infinity_Marble. If it doesn't work, fall back to the plain 'give Weapon_Infinity_Marble' console/chat command directly."
+}

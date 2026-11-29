@@ -1,0 +1,17 @@
+{
+  "Type": "Charging",
+  "Effects": {
+    "ItemPlayerAnimationsId": "TriOrb",
+    "ItemAnimationId": "TriOrbChargeL",
+    "ClearAnimationOnFinish": true,
+    "ClearSoundEventOnFinish": true,
+    "WorldSoundEventId": "SFX_Skeleton_Mage_Spellbook_Charge"
+  },
+  "AllowIndefiniteHold": false,
+  "DisplayProgress": true,
+  "Next": {
+    "3.0": "TriOrb_Cost_Domain"
+  },
+
+  "$Comment": "Domain Expansion: hold the 4th ability key for 3 s (progress bar). At full charge the dome rises; releasing earlier cancels the cast (no key below 3.0)."
+}

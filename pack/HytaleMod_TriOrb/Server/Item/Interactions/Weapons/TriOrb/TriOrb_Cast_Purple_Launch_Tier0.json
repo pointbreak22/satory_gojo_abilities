@@ -1,0 +1,12 @@
+{
+  "Type": "LaunchProjectile",
+  "RunTime": 0.6,
+  "Effects": {
+    "ItemPlayerAnimationsId": "TriOrb",
+    "ItemAnimationId": "TriOrbBeam",
+    "WorldSoundEventId": "SFX_Skeleton_Mage_Spellbook_Impact"
+  },
+  "ProjectileId": "TriOrb_Purple_Tier0",
+
+  "$Comment": "Fires an invisible marker projectile; the plugin removes it at once and starts the repulsor beam of tier 0 for 0.6 s. RunTime keeps the arm stretched out while the beam lasts."
+}

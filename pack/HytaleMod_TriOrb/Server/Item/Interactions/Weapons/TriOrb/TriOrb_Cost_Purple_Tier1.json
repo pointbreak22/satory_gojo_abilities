@@ -1,0 +1,14 @@
+{
+  "Type": "StatsCondition",
+  "Costs": { "Stamina": 17 },
+  "ValueType": "Percent",
+  "Next": {
+    "Type": "ChangeStat",
+    "StatModifiers": { "Stamina": -17 },
+    "ValueType": "Percent",
+    "Next": "TriOrb_Cast_Purple_Launch_Tier1"
+  },
+  "Failed": "TriOrb_Cast_Fail",
+
+  "$Comment": "Stamina cost: needs 17% of max stamina, spends it, then casts TriOrb_Cast_Purple_Launch_Tier1. With less stamina the cast fails."
+}

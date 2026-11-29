@@ -1,0 +1,11 @@
+{
+  "Duration": 0.6,
+  "OverlapBehavior": "Overwrite",
+  "Infinite": false,
+  "Debuff": false,
+  "ApplicationEffects": {
+    "ScreenEffect": "ScreenEffects/TriOrb_Void.png"
+  },
+
+  "$Comment": "Unlimited Void: dark veil over the screen of every player inside the dome, refreshed by the plugin while the dome stands."
+}

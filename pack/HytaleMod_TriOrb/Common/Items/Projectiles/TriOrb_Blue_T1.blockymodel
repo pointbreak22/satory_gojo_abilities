@@ -1,0 +1,27 @@
+{
+  "nodes": [
+    {
+      "id": "1",
+      "name": "Origin_Projectile",
+      "position": { "x": 0, "y": 0, "z": 0 },
+      "orientation": { "x": 0, "y": 0, "z": 0, "w": 1 },
+      "shape": {
+        "type": "quad",
+        "offset": { "x": 0, "y": 0, "z": 0 },
+        "stretch": { "x": 0.28, "y": 0.28, "z": 0.28 },
+        "settings": { "size": { "x": 128, "y": 128 }, "normal": "+Z" },
+        "visible": true,
+        "doubleSided": true,
+        "shadingMode": "fullbright",
+        "unwrapMode": "custom",
+        "textureLayout": {
+          "front": { "offset": { "x": 0, "y": 0 }, "mirror": { "x": false, "y": false }, "angle": 0 }
+        }
+      },
+      "children": []
+    }
+  ],
+  "lod": "auto",
+
+  "$Comment": "Tier 1 of the Blue orb in flight: camera-facing quad with the orb texture, shrunk by stretch; the charging orb above the hand is drawn by the plugin with the same picture and about the same size."
+}

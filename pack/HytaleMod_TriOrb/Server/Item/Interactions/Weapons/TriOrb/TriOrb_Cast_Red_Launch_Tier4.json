@@ -1,0 +1,10 @@
+{
+  "Type": "LaunchProjectile",
+  "RunTime": 0.2,
+  "Effects": {
+    "ItemPlayerAnimationsId": "TriOrb",
+    "ItemAnimationId": "TriOrbReleaseL",
+    "WorldSoundEventId": "SFX_Skeleton_Mage_Spellbook_Impact"
+  },
+  "ProjectileId": "TriOrb_Red_Tier4"
+}

@@ -1,0 +1,18 @@
+{
+  "TexturePath": "Trails/White.png",
+  "LifeSpan": 2,
+  "Roll": 0,
+  "Start": {
+    "Color": "rgba(#8ec8ff, 1.0)",
+    "Width": 0.3
+  },
+  "End": {
+    "Color": "rgba(#1a4fff, 0.0)",
+    "Width": 0.05
+  },
+  "LightInfluence": 1,
+  "Smooth": true,
+  "RenderMode": "BlendAdd",
+
+  "$Comment": "Reuses the vanilla 'Trails/White.png' texture with our own bright-blue Start/End colors. LifeSpan is an INTEGER (a decimal caused a NumberFormatException crash before, confirmed). Roll history: 0 (disk, but that was before the real TargetNodeName bug was fixed) -> 90 (elongated correctly, but lying flat/sideways-horizontal) -> back to 0 now that elongation works, matching the real Large_Projectile.json (an actual flying-projectile trail, closer context than SkeletonMage) - the earlier 'disk' symptom was actually caused by TargetNodeName being empty, not by Roll:0 itself."
+}

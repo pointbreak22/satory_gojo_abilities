@@ -1,0 +1,20 @@
+{
+  "RenderMode": "BlendLinear",
+  "ParticleRotationInfluence": "Billboard",
+  "MaxConcurrentParticles": 3,
+  "ParticleLifeSpan": { "Min": 0.1, "Max": 0.1 },
+  "SpawnRate": { "Min": 30.0, "Max": 30.0 },
+  "SpawnBurst": false,
+  "Particle": {
+    "Texture": "Particles/Textures/TriOrb/TriOrb_Red.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "Animation": {
+      "0": { "Opacity": 1.0, "Scale": { "X": { "Min": 0.14, "Max": 0.14 }, "Y": { "Min": 0.14, "Max": 0.14 } } },
+      "100": { "Opacity": 1.0, "Scale": { "X": { "Min": 0.14, "Max": 0.14 }, "Y": { "Min": 0.14, "Max": 0.14 } } }
+    }
+  },
+  "LinearFiltering": true,
+  "TrailSpawnerPositionMultiplier": 1.0,
+  "TrailSpawnerRotationMultiplier": 1.0,
+  "ParticleRotateWithSpawner": false
+}

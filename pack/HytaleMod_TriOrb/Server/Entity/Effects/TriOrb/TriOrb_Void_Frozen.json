@@ -1,0 +1,14 @@
+{
+  "Duration": 0.6,
+  "OverlapBehavior": "Overwrite",
+  "Infinite": false,
+  "Debuff": true,
+  "ApplicationEffects": {
+    "EntityTopTint": "#ffffff",
+    "EntityBottomTint": "#bfe4ff",
+    "MovementEffects": { "DisableAll": true },
+    "AbilityEffects": { "Disabled": [ "Primary", "Secondary", "Ability1", "Ability2", "Ability3" ] }
+  },
+
+  "$Comment": "Unlimited Void: mobs inside the dome glow white (visible in the dark) and can neither move nor attack. Refreshed by the plugin while the dome stands."
+}

@@ -1,0 +1,9 @@
+{
+  "Group": "com.pointbreak22.triorb",
+  "Name": "TriOrbPhysics",
+  "Version": "1.0.0",
+  "Description": "TriOrb server plugin: Blue orb pulls blocks toward the hit point, Red orb pushes them away.",
+  "Main": "com.pointbreak22.triorb.TriOrbPhysicsPlugin",
+  "ServerVersion": ">=0.7.7 || >=0.8.0-pre.7",
+  "IncludesAssetPack": false
+}

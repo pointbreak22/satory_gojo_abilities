@@ -1,0 +1,6 @@
+{
+  "Spawners": [
+    { "SpawnerId": "TriOrb_Blue_Fly_T1", "FixedRotation": false }
+  ],
+  "BoundingRadius": 1
+}

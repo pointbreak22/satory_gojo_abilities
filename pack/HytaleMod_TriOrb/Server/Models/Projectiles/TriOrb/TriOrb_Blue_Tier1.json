@@ -1,0 +1,20 @@
+{
+  "Model": "Items/Projectiles/TriOrb_Blue_T1.blockymodel",
+  "Texture": "Items/Projectiles/TriOrb_Blue.png",
+  "HitBox": {
+    "Max": { "X": 0.3, "Y": 0.3, "Z": 0.3 },
+    "Min": { "X": -0.3, "Y": -0.3, "Z": -0.3 }
+  },
+  "MinScale": 1,
+  "MaxScale": 1,
+  "Light": { "Color": "#48f", "Radius": 2 },
+  "Trails": [
+    {
+      "PositionOffset": { "X": 0, "Y": 0, "Z": 0 },
+      "TargetNodeName": "Origin_Projectile",
+      "TrailId": "TriOrb_Blue"
+    }
+  ],
+
+  "$Comment": "TIER 1 - medium orb (held 0.5s+)."
+}

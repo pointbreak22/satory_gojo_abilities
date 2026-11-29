@@ -1,0 +1,16 @@
+{
+  "Duration": 0.6,
+  "OverlapBehavior": "Overwrite",
+  "Infinite": false,
+  "Debuff": true,
+  "ApplicationEffects": {
+    "MovementEffects": {
+      "DisableAll": true
+    },
+    "AbilityEffects": {
+      "Disabled": [ "Primary", "Secondary", "Ability1", "Ability2", "Ability3" ]
+    }
+  },
+
+  "$Comment": "Infinity: a mob whose blow was stopped by Gojo's Infinity hangs for 0.6 s (no movement, no new attacks), then recovers. Applied by the TriOrbPhysics plugin."
+}

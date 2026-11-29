@@ -1,0 +1,9 @@
+{
+  "Type": "StatsCondition",
+  "Costs": { "Stamina": 75 },
+  "ValueType": "Percent",
+  "Next": "TriOrb_Domain_Charge",
+  "Failed": "TriOrb_Cast_Fail",
+
+  "$Comment": "Domain Expansion needs 75% of max stamina even to start charging; the stamina is spent when the bar fills (TriOrb_Cost_Domain)."
+}

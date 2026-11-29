@@ -1,0 +1,6 @@
+{
+  "Type": "Simple",
+  "RunTime": 0.1,
+
+  "$Comment": "Ability2 key (rebind it to Caps Lock in the game controls): the TriOrbPhysics plugin sees this chain start and toggles Gojo abilities on or off."
+}

@@ -1,0 +1,9 @@
+{
+  "Spawners": [
+    { "SpawnerId": "TriOrb_Blue_Hand_0", "FixedRotation": false, "StartDelay": 0, "LifeSpan": { "Min": 0.5, "Max": 0.5 } },
+    { "SpawnerId": "TriOrb_Blue_Hand_1", "FixedRotation": false, "StartDelay": 0.5, "LifeSpan": { "Min": 0.5, "Max": 0.5 } },
+    { "SpawnerId": "TriOrb_Blue_Hand_2", "FixedRotation": false, "StartDelay": 1, "LifeSpan": { "Min": 0.5, "Max": 0.5 } },
+    { "SpawnerId": "TriOrb_Blue_Hand_3", "FixedRotation": false, "StartDelay": 1.5, "LifeSpan": { "Min": 8, "Max": 8 } }
+  ],
+  "BoundingRadius": 1
+}

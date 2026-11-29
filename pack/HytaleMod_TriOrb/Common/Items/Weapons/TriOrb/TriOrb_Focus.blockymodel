@@ -1,0 +1,117 @@
+{
+  "nodes": [
+    {
+      "id": "0",
+      "name": "R-Attachment",
+      "position": { "x": 0, "y": 0, "z": 0 },
+      "orientation": { "x": 0, "y": 0, "z": 0, "w": 1 },
+      "shape": {
+        "type": "none",
+        "offset": { "x": 0, "y": 0, "z": 0 },
+        "stretch": { "x": 1, "y": 1, "z": 1 },
+        "settings": { "isPiece": false },
+        "visible": true,
+        "doubleSided": false,
+        "shadingMode": "flat",
+        "unwrapMode": "custom",
+        "textureLayout": {}
+      },
+      "children": [
+        {
+      "id": "0b",
+      "name": "Origin_Projectile",
+      "position": { "x": 0, "y": 0, "z": 0 },
+      "orientation": { "x": 0, "y": 0, "z": 0, "w": 1 },
+      "shape": {
+        "type": "none",
+        "offset": { "x": 0, "y": 0, "z": 0 },
+        "stretch": { "x": 1, "y": 1, "z": 1 },
+        "settings": { "isPiece": false },
+        "visible": true,
+        "doubleSided": false,
+        "shadingMode": "flat",
+        "unwrapMode": "custom",
+        "textureLayout": {}
+      },
+      "children": [
+    {
+      "id": "1",
+      "name": "Origin_Item",
+      "position": { "x": 0, "y": 0, "z": 0 },
+      "orientation": { "x": 0, "y": 0, "z": 0, "w": 1 },
+      "shape": {
+        "type": "none",
+        "offset": { "x": 0, "y": 0, "z": 0 },
+        "stretch": { "x": 1, "y": 1, "z": 1 },
+        "settings": { "isPiece": true },
+        "visible": true,
+        "doubleSided": false,
+        "shadingMode": "flat",
+        "unwrapMode": "custom",
+        "textureLayout": {}
+      },
+      "children": [
+        {
+          "id": "2",
+          "name": "Crystal_Shard",
+          "children": [
+            {
+              "id": "3",
+              "name": "Crystal_Core_Glow",
+              "children": [],
+              "position": { "x": 0, "y": 0, "z": 0 },
+              "orientation": { "x": 0, "y": 0, "z": 0, "w": 1 },
+              "shape": {
+                "type": "box",
+                "offset": { "x": 0, "y": 0, "z": 0 },
+                "stretch": { "x": 1, "y": 1, "z": 1 },
+                "settings": { "size": { "x": 6, "y": 6, "z": 6 } },
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "fullbright",
+                "unwrapMode": "custom",
+                "textureLayout": {
+                  "front": { "offset": { "x": 44, "y": 0 }, "mirror": { "x": false, "y": false }, "angle": 0 },
+                  "back":  { "offset": { "x": 44, "y": 6 }, "mirror": { "x": false, "y": false }, "angle": 0 },
+                  "left":  { "offset": { "x": 44, "y": 12 }, "mirror": { "x": false, "y": false }, "angle": 0 },
+                  "right": { "offset": { "x": 44, "y": 18 }, "mirror": { "x": false, "y": false }, "angle": 0 },
+                  "top":   { "offset": { "x": 44, "y": 24 }, "mirror": { "x": false, "y": false }, "angle": 0 },
+                  "bottom":{ "offset": { "x": 44, "y": 30 }, "mirror": { "x": false, "y": false }, "angle": 0 }
+                }
+              }
+            }
+          ],
+          "position": { "x": 0, "y": 6, "z": 0 },
+          "orientation": { "x": 0.09229595564, "y": 0, "z": 0, "w": 0.99573417832 },
+          "shape": {
+            "type": "box",
+            "offset": { "x": 0, "y": 0, "z": 0 },
+            "stretch": { "x": 1, "y": 1.6, "z": 1 },
+            "settings": { "size": { "x": 10, "y": 16, "z": 10 } },
+            "visible": true,
+            "doubleSided": false,
+            "shadingMode": "standard",
+            "unwrapMode": "custom",
+            "textureLayout": {
+              "front": { "offset": { "x": 0,  "y": 0 },  "mirror": { "x": false, "y": false }, "angle": 0 },
+              "back":  { "offset": { "x": 10, "y": 0 },  "mirror": { "x": false, "y": false }, "angle": 0 },
+              "left":  { "offset": { "x": 20, "y": 0 },  "mirror": { "x": false, "y": false }, "angle": 0 },
+              "right": { "offset": { "x": 30, "y": 0 },  "mirror": { "x": false, "y": false }, "angle": 0 },
+              "top":   { "offset": { "x": 0,  "y": 16 }, "mirror": { "x": false, "y": false }, "angle": 0 },
+              "bottom":{ "offset": { "x": 10, "y": 16 }, "mirror": { "x": false, "y": false }, "angle": 0 }
+            }
+          }
+        }
+      ]
+    }
+      ]
+        }
+      ]
+    }
+  ],
+  "lod": "auto",
+
+  "$Comment_1": "Deliberately NOT sword/staff/book-shaped, per your request. A small (10x16x10) slightly-tilted crystal shard held in the palm, with a tiny 6x6x6 'fullbright' core cube nested inside it for an inner-glow look. This is a hand-held trinket/focus silhouette, closer to a gem or amulet stone than a weapon.",
+  "$Comment_2": "Built from the same box+textureLayout primitives seen in every confirmed .blockymodel (Fireball, Glasses, the Wardrobe furniture prop) - just composed into a new shape by hand rather than copied from an existing item, since no real 'non-weapon spell focus' model exists in the base game to crib from.",
+  "$Comment_3": "Pair with TriOrb_Focus_Texture.png (see the generated placeholder: a violet crystal-ish gradient across most of the sheet, with a bright white/purple patch at the region the Crystal_Core_Glow face offsets point at)."
+}

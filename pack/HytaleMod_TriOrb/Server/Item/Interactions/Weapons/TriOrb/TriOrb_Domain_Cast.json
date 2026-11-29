@@ -1,0 +1,12 @@
+{
+  "Type": "LaunchProjectile",
+  "RunTime": 0.6,
+  "Effects": {
+    "ItemPlayerAnimationsId": "TriOrb",
+    "ItemAnimationId": "TriOrbBeam",
+    "WorldSoundEventId": "SFX_Skeleton_Mage_Spellbook_Impact"
+  },
+  "ProjectileId": "TriOrb_Domain_Marker",
+
+  "$Comment": "Fires an invisible marker; the TriOrbPhysics plugin removes it at once and raises the Unlimited Void dome around the caster."
+}

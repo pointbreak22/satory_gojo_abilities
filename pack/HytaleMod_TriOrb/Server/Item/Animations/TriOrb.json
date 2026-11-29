@@ -1,0 +1,35 @@
+{
+  "Parent": "Item",
+  "Animations": {
+    "TriOrbChargeL": {
+      "ThirdPerson": "Characters/Animations/TriOrb/TriOrb_Charge_L.blockyanim",
+      "ThirdPersonMoving": "Characters/Animations/TriOrb/TriOrb_Charge_L.blockyanim",
+      "FirstPerson": "Characters/Animations/TriOrb/TriOrb_Charge_L_FPS.blockyanim",
+      "Speed": 1
+    },
+    "TriOrbChargeR": {
+      "ThirdPerson": "Characters/Animations/TriOrb/TriOrb_Charge_R.blockyanim",
+      "ThirdPersonMoving": "Characters/Animations/TriOrb/TriOrb_Charge_R.blockyanim",
+      "FirstPerson": "Characters/Animations/TriOrb/TriOrb_Charge_R_FPS.blockyanim",
+      "Speed": 1
+    },
+    "TriOrbReleaseL": {
+      "ThirdPerson": "Characters/Animations/TriOrb/TriOrb_Release_L.blockyanim",
+      "ThirdPersonMoving": "Characters/Animations/TriOrb/TriOrb_Release_L.blockyanim",
+      "FirstPerson": "Characters/Animations/TriOrb/TriOrb_Release_L_FPS.blockyanim",
+      "Speed": 1
+    },
+    "TriOrbReleaseR": {
+      "ThirdPerson": "Characters/Animations/TriOrb/TriOrb_Release_R.blockyanim",
+      "ThirdPersonMoving": "Characters/Animations/TriOrb/TriOrb_Release_R.blockyanim",
+      "FirstPerson": "Characters/Animations/TriOrb/TriOrb_Release_R_FPS.blockyanim",
+      "Speed": 1
+    },
+    "TriOrbBeam": {
+      "ThirdPerson": "Characters/Animations/TriOrb/TriOrb_Beam_L.blockyanim",
+      "ThirdPersonMoving": "Characters/Animations/TriOrb/TriOrb_Beam_L.blockyanim",
+      "FirstPerson": "Characters/Animations/TriOrb/TriOrb_Beam_L_FPS.blockyanim",
+      "Speed": 1
+    }
+  }
+}

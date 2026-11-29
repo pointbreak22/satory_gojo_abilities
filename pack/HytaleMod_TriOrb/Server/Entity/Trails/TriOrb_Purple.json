@@ -1,0 +1,18 @@
+{
+  "TexturePath": "Trails/Void.png",
+  "LifeSpan": 3,
+  "Roll": 0,
+  "Start": {
+    "Color": "rgba(#e0b3ff, 1.0)",
+    "Width": 1.2
+  },
+  "End": {
+    "Color": "rgba(#4b0082, 0.0)",
+    "Width": 0.3
+  },
+  "LightInfluence": 1,
+  "Smooth": true,
+  "RenderMode": "BlendAdd",
+
+  "$Comment": "Custom Trail asset (confirmed real system: Server/Entity/Trails/*.json, attached to a ModelAsset via its 'Trails' array with a matching 'TrailId'). Reuses the vanilla 'Trails/Void.png' texture (already ships with the game) but with our own bright violet start color, a thick 1.2 width, and a 2.5s LifeSpan (vs. the vanilla Void trail's 6s / SkeletonMage's 10s) - long enough that the whole hand-to-target path stays lit for a noticeable moment (your 'repulsor flash but longer' request) without lingering forever."
+}

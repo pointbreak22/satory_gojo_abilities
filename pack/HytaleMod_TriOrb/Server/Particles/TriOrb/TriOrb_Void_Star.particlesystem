@@ -1,0 +1,6 @@
+{
+  "Spawners": [
+    { "SpawnerId": "TriOrb_Void_Star", "FixedRotation": false, "LifeSpan": { "Min": 0.7, "Max": 0.7 } }
+  ],
+  "BoundingRadius": 4
+}

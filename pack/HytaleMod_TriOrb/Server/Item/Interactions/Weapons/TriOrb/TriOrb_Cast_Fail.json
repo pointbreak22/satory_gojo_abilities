@@ -1,0 +1,6 @@
+{
+  "Type": "Simple",
+  "RunTime": 0.1,
+
+  "$Comment": "Not enough stamina: nothing is cast."
+}

@@ -1,0 +1,30 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Build_Black_Cube.name"
+  },
+  "ItemLevel": 10,
+  "MaxStack": 100,
+  "Icon": "Icons/ItemsGenerated/Build_Black_Cube.png",
+  "Categories": [ "Tool.TechnicalBlocks" ],
+  "SubCategory": "BlockSets",
+  "PlayerAnimationsId": "Block",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Cube",
+    "Group": "Dev",
+    "HitboxType": "Full",
+    "Flags": {},
+    "Gathering": { "Breaking": { "GatherType": "Rocks" } },
+    "BlockParticleSetId": "Dust",
+    "Textures": [ { "Weight": 1, "Sides": "BlockTextures/TriOrb_Void.png", "UpDown": "BlockTextures/TriOrb_Void.png" } ],
+    "ParticleColor": "#000000",
+    "BlockSoundSetId": "Soft",
+    "PhysicalMaterialId": "Wool",
+    "CubeShadingMode": "Standard",
+    "TextureComputedColor": "#000000"
+  },
+  "Quality": "Technical",
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+
+  "$Comment": "Pure black block of the Unlimited Void dome (placed and removed by the TriOrbPhysics plugin)."
+}

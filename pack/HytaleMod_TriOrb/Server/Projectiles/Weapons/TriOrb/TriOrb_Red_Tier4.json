@@ -1,0 +1,44 @@
+{
+  "Appearance": "TriOrb_Red_Tier4",
+  "Radius": 0.3,
+  "Height": 0.6,
+  "MuzzleVelocity": 70,
+  "TerminalVelocity": 85,
+  "Gravity": 0.1,
+  "VerticalCenterShot": 0.6,
+  "HorizontalCenterShot": -0.4,
+  "DepthShot": 0.5,
+  "Bounciness": 0.1,
+  "SticksVertically": true,
+  "TimeToLive": 0,
+  "Damage": 0,
+  "HitParticles": { "SystemId": "Impact_Fire" },
+  "MissParticles": { "SystemId": "Impact_Fire" },
+  "DeathParticles": { "SystemId": "Impact_Fire" },
+  "DeathEffectsOnHit": true,
+  "DeadTime": 0,
+  "DeadTimeMiss": 0,
+  "ExplosionConfig": {
+    "DamageEntities": false,
+    "DamageBlocks": false,
+    "BlockDamageRadius": 16,
+    "EntityDamage": 0.0,
+    "EntityDamageRadius": 16,
+    "EntityDamageFalloff": 1.0,
+    "Knockback": {
+      "Type": "Point",
+      "VelocityConfig": {
+        "AirResistance": 0.97,
+        "AirResistanceMax": 0.96,
+        "GroundResistance": 0.94,
+        "GroundResistanceMax": 0.3,
+        "Threshold": 3.0
+      },
+      "Force": 72,
+      "VelocityType": "Set"
+    }
+  },
+
+  "$Comment_1": "TIER 0 (Red/push) - weakest charge level (released before 0.5s hold). Radius 8, push Force 9 (strongest). Held 1.5s+.",
+  "$Comment_2": "Added 'SticksVertically': true + 'DeadTime'/'DeadTimeMiss': 0, same fixes as Blue/Purple tiers."
+}

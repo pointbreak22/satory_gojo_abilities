@@ -1,0 +1,20 @@
+{
+  "Model": "Items/Projectiles/TriOrb_Purple_Laser.blockymodel",
+  "Texture": "Items/Projectiles/TriOrb_Purple_Laser.png",
+  "HitBox": {
+    "Max": { "X": 0.1, "Y": 0.1, "Z": 0.1 },
+    "Min": { "X": -0.1, "Y": -0.1, "Z": -0.1 }
+  },
+  "MinScale": 0.45,
+  "MaxScale": 0.45,
+  "Light": { "Color": "#b4f", "Radius": 3 },
+  "Trails": [
+    {
+      "PositionOffset": { "X": 0, "Y": 0, "Z": 0 },
+      "TargetNodeName": "Origin_Projectile",
+      "TrailId": "TriOrb_Purple"
+    }
+  ],
+
+  "$Comment": "Added 'Trails' (confirmed real field from Server/Models/Projectiles/Weapons/Arrow/Arrow_Crude.json) referencing our own TriOrb_Purple trail definition. The underlying .blockymodel geometry itself was also emptied out (see TriOrb_Purple_Laser.blockymodel) so the only thing visible during flight is this glowing trail streak, not a visible thrown box - matching your 'no visible object, just a beam/flash' request."
+}

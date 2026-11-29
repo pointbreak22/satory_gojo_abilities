@@ -1,0 +1,18 @@
+{
+  "TexturePath": "Trails/White.png",
+  "LifeSpan": 2,
+  "Roll": 0,
+  "Start": {
+    "Color": "rgba(#ff6070, 1.0)",
+    "Width": 0.3
+  },
+  "End": {
+    "Color": "rgba(#c00020, 0.0)",
+    "Width": 0.05
+  },
+  "LightInfluence": 1,
+  "Smooth": true,
+  "RenderMode": "BlendAdd",
+
+  "$Comment": "Same as TriOrb_Blue.json, red colors instead."
+}

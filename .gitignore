@@ -1,0 +1,14 @@
+﻿# Сборка и проверка
+plugin/classes/
+plugin/*.jar
+dist/
+release/
+servertest/
+work/
+backup/
+*.zip
+# Серверные jar Hytale и выгрузки его классов: чужой код, не публикуем
+tools/*.jar
+tools/*.txt
+tools/out/
+tools/patched/

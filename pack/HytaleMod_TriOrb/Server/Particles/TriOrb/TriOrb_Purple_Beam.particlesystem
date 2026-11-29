@@ -1,0 +1,6 @@
+{
+  "Spawners": [
+    { "SpawnerId": "TriOrb_Purple_Beam", "FixedRotation": false, "LifeSpan": { "Min": 0.12, "Max": 0.12 } }
+  ],
+  "BoundingRadius": 1
+}

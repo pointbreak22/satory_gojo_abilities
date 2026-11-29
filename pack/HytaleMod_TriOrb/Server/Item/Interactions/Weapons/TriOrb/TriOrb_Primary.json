@@ -1,0 +1,23 @@
+{
+  "Type": "Charging",
+  "Effects": {
+    "ItemPlayerAnimationsId": "TriOrb",
+    "ItemAnimationId": "TriOrbChargeR",
+    "ClearAnimationOnFinish": true,
+    "ClearSoundEventOnFinish": true,
+    "WorldSoundEventId": "SFX_Skeleton_Mage_Spellbook_Charge"
+  },
+  "AllowIndefiniteHold": true,
+  "DisplayProgress": true,
+  "Next": {
+    "0.01": { "Type": "Simple", "Next": { "Type": "UseBlock", "Failed": "Unarmed_Attack" } },
+    "0.25": "TriOrb_Cost_Blue_Tier0",
+    "0.5": "TriOrb_Cost_Blue_Tier1",
+    "1.0": "TriOrb_Cost_Blue_Tier2",
+    "1.5": "TriOrb_Cost_Blue_Tier3",
+    "2.0": "TriOrb_Cost_Blue_Tier4",
+    "2.5": "TriOrb_Cost_Blue_Tier5"
+  },
+
+  "$Comment": "Short click (under 0.25 s) does the normal hand action (LMB: use block or punch, like the game's empty hand); holding charges: 0.25 / 0.5 / 1.0 / 1.5 / 2.0 / 2.5 s = Tier0..Tier5."
+}
