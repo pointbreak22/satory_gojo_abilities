@@ -141,7 +141,8 @@ public class HandOrbSystem extends EntityTickingSystem<EntityStore> {
         if (d.lengthSquared() < 1e-6) return;
         d.normalize();
         double hl = Math.sqrt(d.x * d.x + d.z * d.z);
-        double rx = hl > 1e-4 ? -d.z / hl : 0, rz = hl > 1e-4 ? d.x / hl : 0;
+        // Вправо от взгляда в координатах Hytale; проверено в игре: с обратным знаком шар оказывался у другой руки.
+        double rx = hl > 1e-4 ? d.z / hl : 0, rz = hl > 1e-4 ? -d.x / hl : 0;
         Vector3d p = transform.getPosition();
         List<Ref<EntityStore>> me = new ArrayList<>(1);
         me.add(self);
