@@ -1,0 +1,6 @@
+{
+  "Type": "Simple",
+  "RunTime": 0.1,
+
+  "$Comment": "Purple released before the orbs merged (under 2 s): nothing is cast and no stamina is spent."
+}

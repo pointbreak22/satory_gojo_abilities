@@ -2,7 +2,7 @@
   "Type": "Charging",
   "Effects": {
     "ItemPlayerAnimationsId": "TriOrb",
-    "ItemAnimationId": "TriOrbChargeL",
+    "ItemAnimationId": "TriOrbPurpleCharge",
     "ClearAnimationOnFinish": true,
     "ClearSoundEventOnFinish": true,
     "WorldSoundEventId": "SFX_Skeleton_Mage_Spellbook_Charge"
@@ -10,13 +10,15 @@
   "AllowIndefiniteHold": true,
   "DisplayProgress": true,
   "Next": {
-    "0.25": "TriOrb_Cost_Purple_Tier0",
-    "0.5": "TriOrb_Cost_Purple_Tier1",
-    "1.0": "TriOrb_Cost_Purple_Tier2",
-    "1.5": "TriOrb_Cost_Purple_Tier3",
-    "2.0": "TriOrb_Cost_Purple_Tier4",
-    "2.5": "TriOrb_Cost_Purple_Tier5"
+    "0.5": "TriOrb_Purple_Fizzle",
+    "1.0": "TriOrb_Purple_Fizzle",
+    "1.5": "TriOrb_Purple_Fizzle",
+    "2.0": "TriOrb_Cost_Purple_Tier1",
+    "2.5": "TriOrb_Cost_Purple_Tier2",
+    "3.0": "TriOrb_Cost_Purple_Tier3",
+    "3.5": "TriOrb_Cost_Purple_Tier4",
+    "4.0": "TriOrb_Cost_Purple_Tier5"
   },
 
-  "$Comment": "Short click (under 0.25 s) does the normal hand action (LMB: use block or punch, like the game's empty hand); holding charges: 0.25 / 0.5 / 1.0 / 1.5 / 2.0 / 2.5 s = Tier0..Tier5."
+  "$Comment": "8 divisions of 0.5 s. The first 4 (up to 2 s) are the cast itself: blue orb in one hand, red in the other, hands meet, orbs merge into purple; releasing earlier casts nothing. Then 2.0 / 2.5 / 3.0 / 3.5 / 4.0 s = beam Tier1..Tier5."
 }

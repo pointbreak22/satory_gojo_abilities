@@ -54,7 +54,7 @@ public class PurpleBeamSystem extends EntityTickingSystem<EntityStore> {
     private static final float[] _WIDTH = {0.05f, 0.07f, 0.1f, 0.42f, 0.46f, 0.5f};
     private static final double _STEP = 0.4;
     /** Откуда идёт луч: от глаз вперёд, вправо и вниз к вытянутой правой руке. */
-    private static final double _EYE = 1.6, _FORWARD = 0.8, _RIGHT = 0.3, _DOWN = 0.3;
+    private static final double _EYE = 1.6, _FORWARD = 0.8, _RIGHT = 0, _DOWN = 0.3;
 
     private static final Map<Ref<EntityStore>, _Beam> _beams = new ConcurrentHashMap<>();
 

@@ -3,7 +3,7 @@
   "RunTime": 2.0,
   "Effects": {
     "ItemPlayerAnimationsId": "TriOrb",
-    "ItemAnimationId": "TriOrbBeam",
+    "ItemAnimationId": "TriOrbPurpleBeam",
     "WorldSoundEventId": "SFX_Skeleton_Mage_Spellbook_Impact"
   },
   "ProjectileId": "TriOrb_Purple_Tier2",

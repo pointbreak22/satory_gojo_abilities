@@ -30,6 +30,18 @@
       "ThirdPersonMoving": "Characters/Animations/TriOrb/TriOrb_Beam_L.blockyanim",
       "FirstPerson": "Characters/Animations/TriOrb/TriOrb_Beam_L_FPS.blockyanim",
       "Speed": 1
+    },
+    "TriOrbPurpleCharge": {
+      "ThirdPerson": "Characters/Animations/TriOrb/TriOrb_Purple_Charge.blockyanim",
+      "ThirdPersonMoving": "Characters/Animations/TriOrb/TriOrb_Purple_Charge.blockyanim",
+      "FirstPerson": "Characters/Animations/TriOrb/TriOrb_Purple_Charge_FPS.blockyanim",
+      "Speed": 1
+    },
+    "TriOrbPurpleBeam": {
+      "ThirdPerson": "Characters/Animations/TriOrb/TriOrb_Purple_Beam.blockyanim",
+      "ThirdPersonMoving": "Characters/Animations/TriOrb/TriOrb_Purple_Beam.blockyanim",
+      "FirstPerson": "Characters/Animations/TriOrb/TriOrb_Purple_Beam_FPS.blockyanim",
+      "Speed": 1
     }
   }
 }
