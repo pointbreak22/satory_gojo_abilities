@@ -15,12 +15,15 @@ import com.hypixel.hytale.protocol.packets.entities.SpawnModelParticles;
 import com.hypixel.hytale.server.core.entity.InteractionChain;
 import com.hypixel.hytale.server.core.entity.InteractionManager;
 import com.hypixel.hytale.server.core.modules.entity.EntityModule;
+import com.hypixel.hytale.server.core.modules.entity.component.HeadRotation;
 import com.hypixel.hytale.server.core.modules.entity.component.TransformComponent;
 import com.hypixel.hytale.server.core.modules.entity.tracker.NetworkId;
 import com.hypixel.hytale.server.core.modules.interaction.InteractionModule;
 import com.hypixel.hytale.server.core.modules.interaction.interaction.config.RootInteraction;
 import com.hypixel.hytale.server.core.universe.PlayerRef;
+import com.hypixel.hytale.server.core.universe.world.ParticleUtil;
 import com.hypixel.hytale.server.core.universe.world.storage.EntityStore;
+import org.joml.Vector3d;
 import org.joml.Vector3f;
 
 import java.util.ArrayList;
@@ -33,6 +36,8 @@ import java.util.List;
  * при любой анимации. Размер растёт с временем удержания ровно как у летящего шара того же уровня.
  * Как только кнопку отпустили, новые частицы не отправляются и шар гаснет за десятую долю секунды.
  * Эффект в самой зарядке (Effects.Particles) не годится: игра не убирает его после броска.
+ * Сам заряжающий свою модель в первом лице не видит, и частица на кости ему не показывается, поэтому ему шар
+ * рисуется в мире у ладони относительно взгляда: вперёд, вниз и в сторону нужной руки.
  */
 public class HandOrbSystem extends EntityTickingSystem<EntityStore> {
 
@@ -46,6 +51,8 @@ public class HandOrbSystem extends EntityTickingSystem<EntityStore> {
     private static final String _NODE = "R-Hand";
     /** Кому слать частицы: игроки в этом радиусе. */
     private static final double _VIEW_RADIUS = 64;
+    /** Положение шара для самого игрока относительно глаз, блоков. */
+    private static final double _EYE = 1.6, _FORWARD = 0.6, _SIDE = 0.32, _DOWN = 0.3;
 
     @Override
     public Query<EntityStore> getQuery() {
@@ -90,12 +97,31 @@ public class HandOrbSystem extends EntityTickingSystem<EntityStore> {
             Ref<EntityStore> self = chunk.getReferenceTo(index);
             if (!viewers.contains(self)) viewers.add(self);
             for (Ref<EntityStore> viewer : viewers) {
-                if (viewer == null || !viewer.isValid()) continue;
+                if (viewer == null || !viewer.isValid() || viewer.equals(self)) continue;
                 PlayerRef player = commandBuffer.getComponent(viewer, PlayerRef.getComponentType());
                 if (player != null) player.getPacketHandler().write(packet);
             }
+            _ShowToSelf(self, transform, chunk.getComponent(index, HeadRotation.getComponentType()), color, particle.scale, commandBuffer);
             return;
         }
+    }
+
+    /** Шар у ладони для самого игрока: в мире, по взгляду; синий слева, красный и фиолетовый справа. */
+    private static void _ShowToSelf(Ref<EntityStore> self, TransformComponent transform, HeadRotation head, String color, float scale,
+                                    CommandBuffer<EntityStore> commandBuffer) {
+        if (head == null) return;
+        Vector3d d = new Vector3d(head.getDirection());
+        if (d.lengthSquared() < 1e-6) return;
+        d.normalize();
+        double hl = Math.sqrt(d.x * d.x + d.z * d.z);
+        double rx = hl > 1e-4 ? -d.z / hl : 0, rz = hl > 1e-4 ? d.x / hl : 0;
+        double side = "Blue".equals(color) ? -_SIDE : _SIDE;
+        Vector3d p = transform.getPosition();
+        List<Ref<EntityStore>> me = new ArrayList<>(1);
+        me.add(self);
+        ParticleUtil.spawnParticleEffect("TriOrb_" + color + "_Dot",
+                p.x + d.x * _FORWARD + rx * side, p.y + _EYE - _DOWN + d.y * _FORWARD, p.z + d.z * _FORWARD + rz * side,
+                0f, 0f, 0f, scale, null, null, me, commandBuffer);
     }
 
     private static float _SizeAt(float t) {
